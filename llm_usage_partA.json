@@ -1,0 +1,41 @@
+{
+  "student_metadata": {
+    "name": "Harsh Gupta",
+    "roll_number": "230093",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-03"
+  },
+  "paper_details": {
+    "title": "Stochastic Dual Coordinate Ascent Methods for Regularized Loss Minimization",
+    "authors": [
+      "Shai Shalev-Shwartz",
+      "Tong Zhang"
+    ],
+    "source": "arXiv:1209.1873v2",
+    "year": 2013,
+    "journal_or_conference": "arXiv preprint",
+    "main_topic": "Stochastic Dual Coordinate Ascent (SDCA) for regularized loss minimization"
+  },
+  "paper_summary": {
+    "problem_addressed": "Efficient optimization methods for large-scale regularized loss minimization problems such as SVM and logistic regression.",
+    "core_contribution": "Provides strong theoretical convergence guarantees for Stochastic Dual Coordinate Ascent (SDCA), comparable or superior to SGD.",
+    "key_results": [
+      "For Lipschitz loss: O~(n + 1/(lambda * epsilon))",
+      "For smooth loss: O~((n + 1/(lambda * gamma)) log(1/epsilon))",
+      "Linear convergence for smooth losses",
+      "Improved analysis for almost smooth losses like hinge loss"
+    ],
+    "methods_analyzed": [
+      "SDCA",
+      "Modified SGD initialization",
+      "Primal-dual convergence analysis"
+    ]
+  },
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains my honest summary and understanding of the selected paper.",
+    "signature": "Harsh Gupta",
+    "date": "2026-03-03"
+  }
+}
